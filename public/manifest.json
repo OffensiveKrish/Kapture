@@ -1,0 +1,26 @@
+{
+  "name": "Upgrdify — Family Financial Vault & Emergency Guide",
+  "short_name": "Upgrdify",
+  "description": "Zero-knowledge AES-256 encrypted family financial vault and emergency guide for Indian families.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#4338ca",
+  "categories": ["finance", "utilities", "lifestyle"],
+  "icons": [
+    {
+      "src": "/upgrdify-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/upgrdify-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
