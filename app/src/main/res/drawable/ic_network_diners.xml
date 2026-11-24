@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="24dp"
+    android:viewportWidth="60"
+    android:viewportHeight="24">
+
+    <!-- Diners Club split circle emblem -->
+    <path
+        android:fillColor="#004A97"
+        android:pathData="M11,2 A9,9 0 1,0 11,20 A9,9 0 1,0 11,2 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M11,4 A7,7 0 0,1 11,18 Z" />
+    <path
+        android:fillColor="#004A97"
+        android:pathData="M11,6 A5,5 0 0,0 11,16 Z" />
+
+    <!-- Diners Club Text Wordmark -->
+    <path
+        android:fillColor="#004A97"
+        android:pathData="M23,6 L26,6 C28.5,6 29.8,7.2 29.8,9.5 C29.8,11.8 28.5,13 26,13 L23,13 Z M24.8,7.5 L24.8,11.5 L25.9,11.5 C27.2,11.5 28,10.8 28,9.5 C28,8.2 27.2,7.5 25.9,7.5 Z" />
+    <path
+        android:fillColor="#004A97"
+        android:pathData="M31.5,8 L33,8 L33,13 L31.5,13 Z M31.5,6 L33,6 L33,7.2 L31.5,7.2 Z" />
+    <path
+        android:fillColor="#004A97"
+        android:pathData="M34.5,8 L36,8 L36,9 C36.5,8.2 37.3,7.8 38.3,7.8 C39.8,7.8 40.5,8.8 40.5,10.2 L40.5,13 L39,13 L39,10.5 C39,9.5 38.5,9.2 37.8,9.2 C37,9.2 36,9.8 36,10.8 L36,13 L34.5,13 Z" />
+    <path
+        android:fillColor="#004A97"
+        android:pathData="M44.5,10.8 L41.5,10.8 C41.6,11.6 42.2,12 43,12 C43.6,12 44.2,11.8 44.5,11.4 L45.5,12.2 C44.8,13 43.8,13.2 42.8,13.2 C41,13.2 40,12 40,10.5 C40,9 41.2,7.8 42.8,7.8 C44.5,7.8 45.5,9 45.5,10.5 C45.5,10.6 45.5,10.7 44.5,10.8 Z M44,9.6 C43.8,9 43.2,8.8 42.6,8.8 C42,8.8 41.6,9.2 41.5,9.6 Z" />
+    <path
+        android:fillColor="#004A97"
+        android:pathData="M47,6 L48.5,6 L48.5,14 L47,14 Z" />
+    <path
+        android:fillColor="#004A97"
+        android:pathData="M50,8 L51.5,8 L51.5,10.5 C51.5,11.8 52.2,12 53,12 L53,13.2 C51.8,13.2 50,12.8 50,11 Z" />
+</vector>

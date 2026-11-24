@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Kapture</string>
+    <string name="app_tagline">Your Cards. Your Control.</string>
+    <string name="notification_channel_reminders">Payment &amp; Statement Reminders</string>
+    <string name="notification_channel_reminders_desc">Notifications for upcoming due dates, statement generation, and fee deadlines</string>
+</resources>

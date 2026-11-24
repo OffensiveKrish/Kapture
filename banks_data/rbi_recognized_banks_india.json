@@ -1,0 +1,848 @@
+[
+  {
+    "name": "AB Bank Ltd.",
+    "category": "Foreign Bank",
+    "website": "https://abbl.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/8/87/AB_Bank_Logo.png",
+    "logoSource": "AB Bank Corporate Site",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "American Express Banking Corp.",
+    "category": "Foreign Bank",
+    "website": "https://www.americanexpress.com/in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/American_Express_logo_%282018%29.svg",
+    "logoSource": "American Express Brand Guidelines",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Australia and New Zealand Banking Group Ltd. (ANZ)",
+    "category": "Foreign Bank",
+    "website": "https://www.anz.com/india",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/ANZ_logo.svg",
+    "logoSource": "ANZ Corporate Brand Assets",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Bank of America N.A.",
+    "category": "Foreign Bank",
+    "website": "https://www.bankofamerica.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Bank_of_America_logo.svg",
+    "logoSource": "Bank of America Brand Resources",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Bank of Bahrain and Kuwait B.S.C.",
+    "category": "Foreign Bank",
+    "website": "https://www.bbkindia.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/2/2a/BBK_logo.png",
+    "logoSource": "BBK Official Website",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Bank of Ceylon",
+    "category": "Foreign Bank",
+    "website": "https://www.boc.lk",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Bank_of_Ceylon_logo.svg",
+    "logoSource": "Bank of Ceylon Corporate Website",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Bank of China Limited",
+    "category": "Foreign Bank",
+    "website": "https://www.bankofchina.com/in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Bank_of_China_logo.svg",
+    "logoSource": "Bank of China Corporate Identity",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Bank of Nova Scotia (Scotiabank)",
+    "category": "Foreign Bank",
+    "website": "https://www.scotiabank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Scotiabank_logo.svg",
+    "logoSource": "Scotiabank Corporate Brand Portal",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Barclays Bank Plc.",
+    "category": "Foreign Bank",
+    "website": "https://www.barclays.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Barclays_logo.svg",
+    "logoSource": "Barclays Official Brand Guidelines",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "BNP Paribas",
+    "category": "Foreign Bank",
+    "website": "https://www.bnpparibas.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/BNP_Paribas_logo.svg",
+    "logoSource": "BNP Paribas Corporate Brand Resources",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Citibank N.A.",
+    "category": "Foreign Bank",
+    "website": "https://www.citigroup.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Citi.svg",
+    "logoSource": "Citigroup Brand Center (Corporate Presence)",
+    "status": "Active (Institutional/Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Cooperatieve Rabobank U.A.",
+    "category": "Foreign Bank",
+    "website": "https://www.rabobank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Rabobank_logo.svg",
+    "logoSource": "Rabobank Brand Guidelines",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Credit Agricole Corporate and Investment Bank",
+    "category": "Foreign Bank",
+    "website": "https://www.ca-cib.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Credit_Agricole.svg",
+    "logoSource": "Credit Agricole Corporate Assets",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "CTBC Bank Co., Ltd.",
+    "category": "Foreign Bank",
+    "website": "https://www.ctbcbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/CTBC_Holding_logo.svg",
+    "logoSource": "CTBC Bank Corporate Identity",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "DBS Bank India Limited",
+    "category": "Foreign Bank",
+    "website": "https://www.dbs.com/in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/DBS_Bank_logo.svg",
+    "logoSource": "DBS Bank Corporate Portal",
+    "status": "Active (Wholly Owned Subsidiary)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Deutsche Bank A.G.",
+    "category": "Foreign Bank",
+    "website": "https://www.db.com/india",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Deutsche_Bank_logo_without_wordmark.svg",
+    "logoSource": "Deutsche Bank Official Brand Center",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Doha Bank Q.P.S.C",
+    "category": "Foreign Bank",
+    "website": "https://dohabank.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/e/e0/Doha_Bank_logo.png",
+    "logoSource": "Doha Bank Official Portal",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Emirates NBD Bank P.J.S.C",
+    "category": "Foreign Bank",
+    "website": "https://www.emiratesnbd.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/en/9/91/Emirates_NBD_logo.svg",
+    "logoSource": "Emirates NBD Corporate Identity",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "First Abu Dhabi Bank PJSC",
+    "category": "Foreign Bank",
+    "website": "https://www.bankfab.com/en-in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/First_Abu_Dhabi_Bank_logo.svg",
+    "logoSource": "FAB Brand Assets",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "FirstRand Bank Limited",
+    "category": "Foreign Bank",
+    "website": "https://www.firstrand.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/FirstRand_Logo.svg",
+    "logoSource": "FirstRand Corporate Website",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Hong Kong and Shanghai Banking Corporation (HSBC)",
+    "category": "Foreign Bank",
+    "website": "https://www.hsbc.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/HSBC_logo_%282018%29.svg",
+    "logoSource": "HSBC Official Brand Guidelines",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Industrial & Commercial Bank of China (ICBC)",
+    "category": "Foreign Bank",
+    "website": "http://www.icbcindia.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Industrial_and_Commercial_Bank_of_China_logo.svg",
+    "logoSource": "ICBC Corporate Website",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Industrial Bank of Korea",
+    "category": "Foreign Bank",
+    "website": "https://global.ibk.co.kr",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Industrial_Bank_of_Korea_logo.svg",
+    "logoSource": "IBK Corporate Portal",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "J.P. Morgan Chase Bank N.A.",
+    "category": "Foreign Bank",
+    "website": "https://www.jpmorgan.com/IN/en/about-us",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/J_P_Morgan_Chase_Logo_2008_1.svg",
+    "logoSource": "J.P. Morgan Corporate Brand Identity",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "JSC VTB Bank",
+    "category": "Foreign Bank",
+    "website": "https://www.vtb.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/VTB_Bank_logo.svg",
+    "logoSource": "VTB Bank Brand Center",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "KEB Hana Bank",
+    "category": "Foreign Bank",
+    "website": "https://global.1qbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Hana_Financial_Group_logo.svg",
+    "logoSource": "Hana Financial Group Brand Identity",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Kookmin Bank",
+    "category": "Foreign Bank",
+    "website": "https://www.kbstar.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/KB_Financial_Group_logo.svg",
+    "logoSource": "KB Kookmin Bank Corporate Identity",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Mashreq Bank P.S.C",
+    "category": "Foreign Bank",
+    "website": "https://www.mashreq.com/in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Mashreq_Bank_logo.svg",
+    "logoSource": "Mashreq Bank Corporate Site",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Mizuho Bank Ltd.",
+    "category": "Foreign Bank",
+    "website": "https://www.mizuhogroup.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mizuho_Financial_Group_Logo.svg",
+    "logoSource": "Mizuho Corporate Brand Resources",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "MUFG Bank, Ltd.",
+    "category": "Foreign Bank",
+    "website": "https://www.bk.mufg.jp/global",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/MUFG_logo.svg",
+    "logoSource": "Mitsubishi UFJ Financial Group Brand Center",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "NatWest Markets Plc",
+    "category": "Foreign Bank",
+    "website": "https://www.natwestmarkets.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/NatWest_Markets_Logo.svg",
+    "logoSource": "NatWest Group Corporate Assets",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "NongHyup Bank",
+    "category": "Foreign Bank",
+    "website": "https://banking.nonghyup.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Nonghyup_Bank_Logo.svg",
+    "logoSource": "NongHyup Financial Group Portal",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "PT Bank Maybank Indonesia TBK",
+    "category": "Foreign Bank",
+    "website": "https://www.maybank.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Maybank_Logo.svg",
+    "logoSource": "Maybank Corporate Brand Portal",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Qatar National Bank (Q.P.S.C.)",
+    "category": "Foreign Bank",
+    "website": "https://www.qnb.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/QNB_Group_logo.svg",
+    "logoSource": "QNB Group Brand Portal",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Sberbank",
+    "category": "Foreign Bank",
+    "website": "https://www.sberbank.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Sberbank_Logo_2020.svg",
+    "logoSource": "Sberbank Corporate Identity",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "SBM Bank (India) Limited",
+    "category": "Foreign Bank",
+    "website": "https://www.sbmbank.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/SBM_Bank_India_logo.png",
+    "logoSource": "SBM Bank India Corporate Portal",
+    "status": "Active (Wholly Owned Subsidiary)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Shinhan Bank",
+    "category": "Foreign Bank",
+    "website": "https://www.shinhanglobal.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Shinhan_Bank_logo.svg",
+    "logoSource": "Shinhan Financial Group Corporate Assets",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Societe Generale",
+    "category": "Foreign Bank",
+    "website": "https://www.societegenerale.asia",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Societe_Generale_logo.svg",
+    "logoSource": "Societe Generale Brand Guidelines",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Sonali Bank Ltd.",
+    "category": "Foreign Bank",
+    "website": "http://www.sonalibank.com.bd",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Sonali_Bank_logo.svg",
+    "logoSource": "Sonali Bank Official Portal",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Standard Chartered Bank",
+    "category": "Foreign Bank",
+    "website": "https://www.sc.com/in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Standard_Chartered_%282021%29.svg",
+    "logoSource": "Standard Chartered Official Brand Portal",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Sumitomo Mitsui Banking Corporation (SMBC)",
+    "category": "Foreign Bank",
+    "website": "https://www.smbc.co.jp/global",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Sumitomo_Mitsui_Banking_Corporation_logo.svg",
+    "logoSource": "SMBC Corporate Identity",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "UBS AG",
+    "category": "Foreign Bank",
+    "website": "https://www.ubs.com/in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/UBS_Logo.svg",
+    "logoSource": "UBS Official Brand Guidelines",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "United Overseas Bank Limited (UOB)",
+    "category": "Foreign Bank",
+    "website": "https://www.uob.com.sg",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/United_Overseas_Bank_logo.svg",
+    "logoSource": "UOB Corporate Brand Guidelines",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Woori Bank",
+    "category": "Foreign Bank",
+    "website": "https://go.wooribank.com/in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Woori_Bank_logo.svg",
+    "logoSource": "Woori Financial Group Brand Assets",
+    "status": "Active (Branch Mode)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Airtel Payments Bank Ltd.",
+    "category": "Payments Bank",
+    "website": "https://www.airtel.in/bank",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Airtel_Payments_Bank_Logo.svg",
+    "logoSource": "Airtel Payments Bank Brand Assets",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Fino Payments Bank Ltd.",
+    "category": "Payments Bank",
+    "website": "https://www.finobank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Fino_Payments_Bank_logo.png",
+    "logoSource": "Fino Payments Bank Corporate Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "India Post Payments Bank Ltd.",
+    "category": "Payments Bank",
+    "website": "https://www.ippbonline.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/India_Post_Payments_Bank_Logo.svg",
+    "logoSource": "Department of Posts / IPPB Official Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Jio Payments Bank Ltd.",
+    "category": "Payments Bank",
+    "website": "https://www.jiopaymentsbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Jio_Payments_Bank_logo.png",
+    "logoSource": "Jio Payments Bank Official Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "NSDL Payments Bank Limited",
+    "category": "Payments Bank",
+    "website": "https://nsdlbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/NSDL_Payments_Bank_logo.png",
+    "logoSource": "NSDL Payments Bank Official Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Paytm Payments Bank Ltd.",
+    "category": "Payments Bank",
+    "website": "https://www.paytmbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Paytm_Payments_Bank_logo.svg",
+    "logoSource": "Paytm Brand Center",
+    "status": "Restricted (Under RBI Operational Direction)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Axis Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.axisbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Axis_Bank_logo.svg",
+    "logoSource": "Axis Bank Corporate Brand Assets",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Bandhan Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://bandhanbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bandhan_Bank_Logo.svg",
+    "logoSource": "Bandhan Bank Official Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "City Union Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.cityunionbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/City_Union_Bank_Logo.svg",
+    "logoSource": "City Union Bank Corporate Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "CSB Bank Limited",
+    "category": "Private Sector Bank",
+    "website": "https://www.csb.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/CSB_Bank_logo.svg",
+    "logoSource": "CSB Bank Corporate Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "DCB Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.dcbbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/DCB_Bank_logo.svg",
+    "logoSource": "DCB Bank Corporate Identity",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Dhanlaxmi Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.dhanbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Dhanlaxmi_Bank_Logo.svg",
+    "logoSource": "Dhanlaxmi Bank Official Site",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Federal Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.federalbank.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Federal_Bank_Logo.svg",
+    "logoSource": "Federal Bank Corporate Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "HDFC Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.hdfcbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/HDFC_Bank_Logo.svg",
+    "logoSource": "HDFC Bank Corporate Brand Center",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "ICICI Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.icicibank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/ICICI_Bank_Logo.svg",
+    "logoSource": "ICICI Bank Corporate Brand Guidelines",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "IDBI Bank Limited",
+    "category": "Private Sector Bank",
+    "website": "https://www.idbibank.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/IDBI_Bank_logo.svg",
+    "logoSource": "IDBI Bank Corporate Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "IDFC FIRST Bank Limited",
+    "category": "Private Sector Bank",
+    "website": "https://www.idfcfirstbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/IDFC_First_Bank_logo.svg",
+    "logoSource": "IDFC FIRST Bank Brand Center",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "IndusInd Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.indusind.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/IndusInd_Bank_Logo.svg",
+    "logoSource": "IndusInd Bank Official Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Jammu & Kashmir Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.jkbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Jammu_%26_Kashmir_Bank_logo.svg",
+    "logoSource": "J&K Bank Corporate Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Karnataka Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://karnatakabank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Karnataka_Bank_Logo.svg",
+    "logoSource": "Karnataka Bank Corporate Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Karur Vysya Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.kvb.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Karur_Vysya_Bank_Logo.svg",
+    "logoSource": "Karur Vysya Bank Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Kotak Mahindra Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.kotak.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kotak_Mahindra_Bank_logo.svg",
+    "logoSource": "Kotak Mahindra Bank Corporate Identity",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Nainital Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.nainitalbank.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Nainital_Bank_Logo.png",
+    "logoSource": "Nainital Bank Corporate Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "RBL Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.rblbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/RBL_Bank_logo.svg",
+    "logoSource": "RBL Bank Corporate Brand Resources",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "South Indian Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.southindianbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/South_Indian_Bank_Logo.svg",
+    "logoSource": "South Indian Bank Corporate Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Tamilnad Mercantile Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.tmb.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Tamilnad_Mercantile_Bank_Logo.svg",
+    "logoSource": "Tamilnad Mercantile Bank Corporate Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "YES Bank Ltd.",
+    "category": "Private Sector Bank",
+    "website": "https://www.yesbank.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Yes_Bank_Logo.svg",
+    "logoSource": "YES Bank Corporate Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Bank of Baroda",
+    "category": "Public Sector Bank",
+    "website": "https://www.bankofbaroda.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Bank_of_Baroda_logo.svg",
+    "logoSource": "Bank of Baroda Official Website & Brand Assets",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Bank of India",
+    "category": "Public Sector Bank",
+    "website": "https://bankofindia.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bank_of_India_logo.svg",
+    "logoSource": "Bank of India Official Brand Assets",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Bank of Maharashtra",
+    "category": "Public Sector Bank",
+    "website": "https://bankofmaharashtra.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Bank_of_Maharashtra_logo.svg",
+    "logoSource": "Bank of Maharashtra Official Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Canara Bank",
+    "category": "Public Sector Bank",
+    "website": "https://canarabank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Canara_Bank_Logo.svg",
+    "logoSource": "Canara Bank Corporate Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Central Bank of India",
+    "category": "Public Sector Bank",
+    "website": "https://www.centralbankofindia.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Central_Bank_of_India.svg",
+    "logoSource": "Central Bank of India Official Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Indian Bank",
+    "category": "Public Sector Bank",
+    "website": "https://indianbank.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Indian_Bank_logo.svg",
+    "logoSource": "Indian Bank Official Corporate Identity",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Indian Overseas Bank",
+    "category": "Public Sector Bank",
+    "website": "https://www.iob.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Indian_Overseas_Bank_Logo.svg",
+    "logoSource": "Indian Overseas Bank Corporate Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Punjab & Sind Bank",
+    "category": "Public Sector Bank",
+    "website": "https://punjabandsindbank.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Punjab_%26_Sind_Bank_logo.svg",
+    "logoSource": "Punjab & Sind Bank Corporate Site",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Punjab National Bank",
+    "category": "Public Sector Bank",
+    "website": "https://www.pnbindia.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Punjab_National_Bank_Logo.svg",
+    "logoSource": "Punjab National Bank Brand Guidelines",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "State Bank of India",
+    "category": "Public Sector Bank",
+    "website": "https://sbi.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/SBI-logo.svg",
+    "logoSource": "State Bank of India Official Brand Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "UCO Bank",
+    "category": "Public Sector Bank",
+    "website": "https://www.ucobank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/UCO_Bank_Logo.svg",
+    "logoSource": "UCO Bank Official Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Union Bank of India",
+    "category": "Public Sector Bank",
+    "website": "https://www.unionbankofindia.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Union_Bank_of_India_Logo.svg",
+    "logoSource": "Union Bank of India Official Brand Guidelines",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "AU Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://www.aubank.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/AU_Small_Finance_Bank_logo.svg",
+    "logoSource": "AU Small Finance Bank Official Website",
+    "status": "Active (Amalgamated Fincare SFB)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Capital Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://www.capitalbank.co.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Capital_Small_Finance_Bank_Logo.png",
+    "logoSource": "Capital Small Finance Bank Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Equitas Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://www.equitasbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Equitas_Small_Finance_Bank_logo.svg",
+    "logoSource": "Equitas SFB Brand Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "ESAF Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://www.esafbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/ESAF_Small_Finance_Bank_logo.png",
+    "logoSource": "ESAF SFB Official Portal",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Jana Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://www.janabank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Jana_Small_Finance_Bank_Logo.svg",
+    "logoSource": "Jana Small Finance Bank Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "North East Small Finance Bank Ltd. (Slice SFB)",
+    "category": "Small Finance Bank",
+    "website": "https://www.nesfb.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Slice_company_logo.svg",
+    "logoSource": "Slice & North East SFB Merger Brand Assets",
+    "status": "Active (Merged with slice)",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Shivalik Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://shivalikbank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Shivalik_Small_Finance_Bank_Logo.png",
+    "logoSource": "Shivalik SFB Official Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Suryoday Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://www.suryodaybank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Suryoday_Small_Finance_Bank_logo.svg",
+    "logoSource": "Suryoday SFB Corporate Site",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Ujjivan Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://www.ujjivansfb.in",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ujjivan_Small_Finance_Bank_logo.svg",
+    "logoSource": "Ujjivan SFB Corporate Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Unity Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://theunitybank.com",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Unity_Small_Finance_Bank_Logo.png",
+    "logoSource": "Unity SFB Official Website",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  },
+  {
+    "name": "Utkarsh Small Finance Bank Ltd.",
+    "category": "Small Finance Bank",
+    "website": "https://www.utkarsh.bank",
+    "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Utkarsh_Small_Finance_Bank_logo.svg",
+    "logoSource": "Utkarsh SFB Brand Guidelines",
+    "status": "Active",
+    "verificationStatus": "Verified"
+  }
+]
