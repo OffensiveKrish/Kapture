@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.1.1] - 2026-11-24
+
+### Added
+- **In-App Automatic Update Notifications & GitHub Release Checker**:
+  - Direct integration with GitHub Releases API (`repos/OffensiveKrish/Kapture/releases/latest`) ensuring users are automatically notified when newer versions are published.
+  - Background `AppUpdateCheckWorker` leveraging Android WorkManager for periodic 24-hour network-constrained checks with zero battery drain.
+  - Interactive "Software Updates" dashboard in the `AboutScreen` enabling manual checks, release notes preview, and direct APK download links.
+  - Dedicated Android system notification channel (`channel_app_updates`) delivering status bar alerts and in-app Notification Center integration.
+  - `AppUpdateManagerTest` unit test suite verifying semantic version comparison across release formats.
+
+### Changed
+- Configured GitHub repository About metadata: description and 10 official repository topics for project discoverability.
+
+---
+
 ## [2.1.0] - 2026-11-24
 
 ### Added

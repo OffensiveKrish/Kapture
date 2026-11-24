@@ -10,6 +10,7 @@ import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Color
+import android.net.Uri
 import android.os.Build
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
@@ -62,6 +63,7 @@ class NotificationHelper(private val context: Context) {
         const val CHANNEL_ID_SYNC_STATUS = "channel_sync_status_v2"
         const val CHANNEL_ID_BACKUP_ALERTS = "channel_backup_alerts"
         const val CHANNEL_ID_VAULT_REMINDERS = "channel_vault_reminders"
+        const val CHANNEL_ID_APP_UPDATES = "channel_app_updates"
 
         // Legacy / Backward compatibility channel
         const val CHANNEL_ID_REMINDERS = "channel_cc_reminders"
@@ -256,6 +258,16 @@ class NotificationHelper(private val context: Context) {
                     enableLights(true)
                     lightColor = COLOR_BRAND_NAVY
                     lockscreenVisibility = NotificationCompat.VISIBILITY_PRIVATE
+                },
+                NotificationChannel(
+                    CHANNEL_ID_APP_UPDATES,
+                    "App Updates & Releases",
+                    NotificationManager.IMPORTANCE_DEFAULT
+                ).apply {
+                    group = GROUP_ID_SYSTEM
+                    description = "Alerts when a newer version of Kapture is available on GitHub"
+                    enableLights(true)
+                    lightColor = COLOR_BRAND_NAVY
                 },
                 NotificationChannel(
                     CHANNEL_ID_REMINDERS,
@@ -1319,6 +1331,46 @@ class NotificationHelper(private val context: Context) {
         }
 
         postNotification(notificationId, builder.build())
+    }
+
+    fun showAppUpdateNotification(
+        versionName: String,
+        releaseNotes: String,
+        releaseUrl: String,
+        downloadUrl: String?
+    ) {
+        val targetUrl = downloadUrl ?: releaseUrl
+        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(targetUrl)).apply {
+            flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
+        }
+        val pendingIntent = PendingIntent.getActivity(
+            context,
+            9999,
+            intent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+
+        val cleanNotes = if (releaseNotes.isNotBlank()) {
+            releaseNotes.lines().firstOrNull { it.isNotBlank() && !it.startsWith("#") } ?: "Tap to download the update."
+        } else {
+            "A new version of Kapture is ready. Tap to download."
+        }
+
+        val builder = NotificationCompat.Builder(context, CHANNEL_ID_APP_UPDATES)
+            .setSmallIcon(R.drawable.ic_notif_sync)
+            .setColor(COLOR_BRAND_NAVY)
+            .setContentTitle("🎉 New Kapture Update: v$versionName")
+            .setContentText(cleanNotes)
+            .setStyle(NotificationCompat.BigTextStyle().bigText("Version $versionName is now available on GitHub.\n\n$cleanNotes"))
+            .setPriority(NotificationCompat.PRIORITY_DEFAULT)
+            .setCategory(NotificationCompat.CATEGORY_STATUS)
+            .setContentIntent(pendingIntent)
+            .setAutoCancel(true)
+            .addAction(R.drawable.ic_action_view, "Download Update", pendingIntent)
+
+        appLogoBitmap?.let { builder.setLargeIcon(it) }
+
+        postNotification(9999, builder.build())
     }
 
     private fun createNavigationPendingIntent(

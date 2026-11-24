@@ -88,5 +88,24 @@ class CreditCardApp : Application() {
         // Immediate one-time recovery on startup
         val immediateRecoveryRequest = androidx.work.OneTimeWorkRequestBuilder<com.creditcardmanager.app.data.worker.TransactionRecoveryWorker>().build()
         WorkManager.getInstance(this).enqueue(immediateRecoveryRequest)
+
+        // Schedule periodic check for application updates (only runs when connected to internet)
+        val updateConstraints = Constraints.Builder()
+            .setRequiredNetworkType(NetworkType.CONNECTED)
+            .build()
+        val updateCheckRequest = PeriodicWorkRequestBuilder<com.creditcardmanager.app.data.worker.AppUpdateCheckWorker>(
+            24, TimeUnit.HOURS
+        ).setConstraints(updateConstraints).build()
+        WorkManager.getInstance(this).enqueueUniquePeriodicWork(
+            "app_update_check_work",
+            ExistingPeriodicWorkPolicy.KEEP,
+            updateCheckRequest
+        )
+
+        // Immediate one-time check for updates on startup
+        val immediateUpdateRequest = androidx.work.OneTimeWorkRequestBuilder<com.creditcardmanager.app.data.worker.AppUpdateCheckWorker>()
+            .setConstraints(updateConstraints)
+            .build()
+        WorkManager.getInstance(this).enqueue(immediateUpdateRequest)
     }
 }
