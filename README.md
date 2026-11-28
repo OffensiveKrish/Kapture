@@ -1,9 +1,40 @@
-# Kapture (Android)
+<div align="center">
 
-> **Your Cards. Your Control.**  
-> *100% Offline • Privacy-First • Zero Advertisements • Modern Material 3 UI**
+<img src="app/src/main/res/drawable-nodpi/app_logo.png" alt="Kapture Logo" width="112" height="112" />
 
-A comprehensive, production-quality Android application built with **Kotlin**, **Jetpack Compose**, and **Room SQLite**. It empowers users to manage multiple credit cards in one unified place, track billing cycles and cutoffs, estimate outstanding balances using exact minor currency math, manage payments, schedule local notifications, compare card benefits, audit statements through reconciliation mode, and create encrypted AES-256 local backups.
+# Kapture
+
+**Your Cards. Your Control.**  
+*100% Offline • Privacy-First • Zero Advertisements • Modern Material 3 UI*
+
+[![Latest Release](https://img.shields.io/github/v/release/OffensiveKrish/Kapture?style=for-the-badge&color=7938F5)](https://github.com/OffensiveKrish/Kapture/releases)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
+[![Website](https://img.shields.io/badge/Website-Live-16B89A?style=for-the-badge)](https://offensivekrish.github.io/Kapture/)
+[![Security Policy](https://img.shields.io/badge/Security-Policy-success?style=for-the-badge)](SECURITY.md)
+[![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B%20(API%2026)-green.svg?style=for-the-badge)](https://developer.android.com)
+
+</div>
+
+---
+
+> [!NOTE]
+> **Free & Open Source Software (FOSS)** — Kapture is 100% open-source software distributed under the **GNU General Public License v3.0 (GPLv3)**. Visit the official product website at **[offensivekrish.github.io/Kapture](https://offensivekrish.github.io/Kapture/)**.
+
+A comprehensive, production-quality Android application built with **Kotlin**, **Jetpack Compose**, and **Room SQLite**. It empowers users to manage multiple credit cards, bank accounts, digital wallets, deposits, and investments in one unified offline ledger, track billing cycles and cutoffs, estimate outstanding balances using exact minor currency math, detect transactions on-device via SMS parsing, audit statements through reconciliation mode, and create encrypted AES-256-GCM local backups.
+
+---
+
+## 📥 Download
+
+Get the official, cryptographically signed Android build directly from our GitHub Releases:
+
+| Package | Download Link | Description |
+| :--- | :--- | :--- |
+| **Production APK** | [**Download Kapture APK (v2.1.2)**](https://github.com/OffensiveKrish/Kapture/releases/latest/download/Kapture-v2.1.2-release.apk) | Signed release APK for Android 8.0+ (Recommended) |
+| **Android App Bundle** | [**Download Kapture AAB (v2.1.2)**](https://github.com/OffensiveKrish/Kapture/releases/latest/download/app-release.aab) | Modular release App Bundle |
+| **SHA-256 Checksums** | [**View Release Checksums**](https://github.com/OffensiveKrish/Kapture/releases/latest/download/SHA256SUMS.txt) | Cryptographic file integrity hashes |
+
+All releases and version history can be found on the [GitHub Releases Page](https://github.com/OffensiveKrish/Kapture/releases).
 
 ---
 
@@ -73,7 +104,7 @@ The application is structured following Clean Architecture and MVVM principles:
 40. **Pattern Lock Setup** (`pattern_setup`): 2-step setup with interactive 3x3 touch canvas and salted SHA-256 hashing.
 41. **Privacy & Data Reset** (`privacy_data_management`): Security documentation and nuclear application data erase.
 42. **Financial Calculation Guide** (`help_guide`): Mathematical formulas for balance, utilization, grace period, and waivers.
-43. **About Application** (`about`): Version 2.1.0, zero-tracker guarantee, and open-source library disclosures.
+43. **About Application** (`about`): Dynamic version & build badge, live GitHub release update checker, zero-tracker guarantee, and GNU GPLv3 license links.
 
 ---
 
@@ -98,6 +129,16 @@ The application is structured following Clean Architecture and MVVM principles:
   ```
 - The generated production artifacts are located at:
   ```
-  app/build/outputs/apk/release/Kapture-v2.1.0-release.apk
+  app/build/outputs/apk/release/Kapture-v2.1.2-release.apk
   app/build/outputs/bundle/release/app-release.aab
   ```
+
+---
+
+## 📜 Open Source License & Governance
+
+- **License:** Distributed under the **GNU General Public License v3.0 (GPLv3)**. See [LICENSE](LICENSE) for full terms.
+- **Security Policy:** See [SECURITY.md](SECURITY.md) for responsible disclosure and cryptographic guarantees.
+- **Contributing:** Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) before opening a Pull Request.
+- **Changelog:** Full version history in [CHANGELOG.md](CHANGELOG.md).
+- **Author & Maintainer:** Krishnendu Samanta ([@OffensiveKrish](https://github.com/OffensiveKrish))

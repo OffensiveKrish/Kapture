@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.1.2] - 2026-11-28
+
+### Added
+- **Official GNU GPLv3 Open-Source Licensing & Governance**:
+  - Added official `LICENSE` (GNU General Public License v3.0 / GPLv3), `SECURITY.md`, and `CONTRIBUTING.md`.
+  - Updated `AboutScreen` inside the app with verified developer identity (`Krishnendu Samanta`), official GitHub repository link, live website URL (`https://offensivekrish.github.io/Kapture/`), and GPLv3 license disclosure card.
+- **Official Product Website (GitHub Pages)**:
+  - Published responsive 6-page fintech website in `/docs` live at [https://offensivekrish.github.io/Kapture/](https://offensivekrish.github.io/Kapture/) featuring interactive offline ledger math simulator, real device screenshots, permissions audit, and direct signed downloads.
+- **Release Verification Assets**:
+  - Added standardized `SHA256SUMS.txt` and per-release checksum files for every public APK and AAB artifact.
+
+### Changed
+- Replaced placeholder developer repository and support links in `AboutScreen.kt` with official repository (`OffensiveKrish/Kapture`) and maintainer support contact.
+- Standardized repository README badges and open-source download links across documentation and website.
+
+---
+
 ## [2.1.1] - 2026-11-24
 
 ### Added
