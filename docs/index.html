@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kapture — Privacy-First Offline Personal Finance & Credit Card Manager</title>
+  <meta name="description" content="Take control of your financial life with Kapture. 100% offline, privacy-first personal finance and credit card portfolio manager for Android with zero trackers, zero ads, and deterministic integer ledger math.">
+  <meta name="keywords" content="Kapture, Android, credit card manager, personal finance, offline ledger, privacy-first, Jetpack Compose, Material 3, finance app">
+  <link rel="canonical" href="https://offensivekrish.github.io/Kapture/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://offensivekrish.github.io/Kapture/">
+  <meta property="og:title" content="Kapture — Privacy-First Offline Personal Finance & Credit Card Manager">
+  <meta property="og:description" content="100% Offline, Zero Ads, Zero Trackers. Manage multi-card portfolios, billing cycles, automated SMS transaction detection, and encrypted financial vaults.">
+  <meta property="og:image" content="https://offensivekrish.github.io/Kapture/assets/images/app_logo.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kapture — Privacy-First Personal Finance">
+  <meta name="twitter:description" content="Deterministic financial ledger for Android. 100% offline with zero cloud telemetry.">
+  <meta name="twitter:image" content="https://offensivekrish.github.io/Kapture/assets/images/app_logo.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-link" aria-label="Kapture Home">
+        <img src="assets/images/kapture_wordmark_dark.png" alt="Kapture Logo" class="brand-logo-img">
+      </a>
+
+      <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="features.html" class="nav-link">Features</a></li>
+        <li><a href="detection.html" class="nav-link">Detection</a></li>
+        <li><a href="privacy.html" class="nav-link">Privacy & Security</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ & Support</a></li>
+        <li><a href="download.html" class="nav-link">Download</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://github.com/OffensiveKrish/Kapture/releases/latest" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+          <span>Get v2.1.1 APK</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge badge-purple">
+            <span>🛡️ 100% Offline • Zero Trackers • Zero Ads</span>
+          </div>
+
+          <h1 class="hero-title">
+            Take Control of Your <span class="gradient-text">Financial Life</span> with Kapture.
+          </h1>
+
+          <p class="hero-subtitle">
+            A premium, privacy-first personal finance and credit card portfolio manager for Android. Track bank accounts, optimize credit card billing cycles, detect transactions via offline SMS parsing, and protect your records with hardware biometric encryption.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://github.com/OffensiveKrish/Kapture/releases/download/v2.1.1/Kapture-v2.1.1-release.apk" class="btn btn-primary">
+              <span>📥 Download Production APK (v2.1.1)</span>
+            </a>
+            <a href="features.html" class="btn btn-secondary">
+              <span>Explore 43+ Features &rarr;</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-number">100%</span>
+              <span class="metric-label">Offline Operation</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-number">0</span>
+              <span class="metric-label">Trackers or Telemetry</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-number">43+</span>
+              <span class="metric-label">Dedicated Screens</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-number">674</span>
+              <span class="metric-label">Automated Unit Tests</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="phone-mockup">
+            <div class="phone-screen">
+              <img src="assets/images/screenshot_dashboard.png" alt="Kapture Android Application Home Dashboard">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features Grid -->
+    <section class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-purple">Engineered for Accuracy</span>
+          <h2 class="section-title">Built with Zero Compromises on Privacy and Mathematics</h2>
+          <p class="section-desc">Traditional finance apps upload your banking logs to remote cloud servers. Kapture runs entirely on your device with exact minor currency mathematics.</p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">💳</div>
+            <h3 class="feature-title">Multi-Card Portfolio & Cutoffs</h3>
+            <p class="feature-text">Manage all your credit cards in one unified place. Track statement dates, payment cutoff deadlines, grace periods, APRs, and annual fee waiver spend progress.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">🧮</div>
+            <h3 class="feature-title">Deterministic Integer Ledger</h3>
+            <p class="feature-text">Zero floating-point rounding errors. All transactions, installment schedules, and statement balances use 64-bit integer minor currency units (paise/cents) for mathematically exact accounting.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">⚡</div>
+            <h3 class="feature-title">Smart Purchase Advisor</h3>
+            <p class="feature-text">Know instantly which card to swipe. The Interest-Free Sorting engine ranks cards dynamically based on remaining days in their billing cycle so you maximize grace periods.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">📱</div>
+            <h3 class="feature-title">On-Device Transaction Detection</h3>
+            <p class="feature-text">Offline regex engine parses financial SMS alerts and incoming notifications on-device. Identifies bank debits/credits, credit card spends, refunds, and UPI transfers with deduplication.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">🏦</div>
+            <h3 class="feature-title">Comprehensive Asset Portfolio</h3>
+            <p class="feature-text">Complete management for Bank Accounts, Digital Wallets, Fixed Deposits, Government Schemes (PPF, SSY), Sovereign Gold Bonds, and personal liabilities.</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">🔐</div>
+            <h3 class="feature-title">AES-256-GCM Vault & Biometrics</h3>
+            <p class="feature-text">Protect statements, receipts, and tax records in the sandboxed Financial Vault. Lock the app with AndroidX BiometricPrompt or salted SHA-256 custom pattern canvas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Showcase / Interactive Carousel -->
+    <section class="showcase-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-teal">Authentic Android UI</span>
+          <h2 class="section-title">Explore Kapture's Real Android Experience</h2>
+          <p class="section-desc">Designed with Material 3, fluid bottom sheets, custom card visualizers, and seamless light and dark palettes.</p>
+        </div>
+
+        <div class="showcase-tabs">
+          <button class="tab-btn active" data-showcase="dashboard">Dashboard & Spend Order</button>
+          <button class="tab-btn" data-showcase="cards">Cards & Statements</button>
+          <button class="tab-btn" data-showcase="accounts">Bank Accounts & SMS Discovery</button>
+          <button class="tab-btn" data-showcase="security">Biometric & App Lock</button>
+        </div>
+
+        <div class="showcase-container">
+          <div class="showcase-info">
+            <h3 class="showcase-title" id="showcase-title">Real-Time Dashboard & Spend Optimizer</h3>
+            <p class="showcase-desc" id="showcase-desc">Instant financial overview showing aggregate outstanding debt, available credit limit across all portfolios, and active cards ranked by optimal interest-free grace periods.</p>
+
+            <ul class="showcase-points" id="showcase-points">
+              <li class="showcase-point"><span class="showcase-point-icon">&#10003;</span><span>Aggregate credit limit and dynamic utilization gauge (&lt;30% healthy threshold alert).</span></li>
+              <li class="showcase-point"><span class="showcase-point-icon">&#10003;</span><span>Overdue statement warnings and upcoming bill countdown banners with 'Pay Now' triggers.</span></li>
+              <li class="showcase-point"><span class="showcase-point-icon">&#10003;</span><span>Smart Purchase Advisor ranks cards with maximum days remaining before billing cutoff.</span></li>
+            </ul>
+
+            <div style="margin-top: 14px;">
+              <a href="features.html" class="btn btn-secondary btn-sm">See Full Screen Inventory &rarr;</a>
+            </div>
+          </div>
+
+          <div class="showcase-frame">
+            <div class="phone-mockup">
+              <div class="phone-screen">
+                <img id="showcase-img" src="assets/images/screenshot_dashboard.png" alt="Kapture Android Application Home Dashboard with Credit Utilization">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Offline Ledger Simulator -->
+    <section class="ledger-demo-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-purple">Interactive Live Demo</span>
+          <h2 class="section-title">Test Kapture's Ledger & Grace Period Math</h2>
+          <p class="section-desc">Experience how Kapture calculates exact available limits in minor units and calculates interest-free purchase windows without touching an external server.</p>
+        </div>
+
+        <div class="demo-box">
+          <div class="demo-inputs">
+            <div class="input-group">
+              <label for="calc-limit" class="input-label">Total Credit Limit (₹)</label>
+              <input type="number" id="calc-limit" class="input-field" value="250000" min="0" step="1000">
+            </div>
+
+            <div class="input-group">
+              <label for="calc-spent" class="input-label">Current Card Spend (₹)</label>
+              <input type="number" id="calc-spent" class="input-field" value="27500" min="0" step="500">
+            </div>
+
+            <div class="input-group">
+              <label for="calc-cycle-day" class="input-label">Monthly Statement Generation Day</label>
+              <input type="number" id="calc-cycle-day" class="input-field" value="18" min="1" max="31">
+            </div>
+
+            <div class="input-group">
+              <label for="calc-grace-days" class="input-label">Payment Grace Window (Days after Statement)</label>
+              <input type="number" id="calc-grace-days" class="input-field" value="20" min="15" max="30">
+            </div>
+          </div>
+
+          <div class="demo-results">
+            <h4 style="color: #FFFFFF; font-size: 1.1rem; font-weight: 700;">Deterministic Ledger Output</h4>
+
+            <div class="result-card">
+              <span class="result-label">Available Credit Limit:</span>
+              <span class="result-value teal" id="calc-out-available">₹2,22,500.00</span>
+            </div>
+
+            <div class="result-card">
+              <span class="result-label">Portfolio Credit Utilization:</span>
+              <span class="result-value" id="calc-out-utilization">11.0%</span>
+            </div>
+
+            <div class="result-card">
+              <span class="result-label">Utilization Classification:</span>
+              <span class="result-value teal" id="calc-out-status">Healthy (&lt;30% RBI target)</span>
+            </div>
+
+            <div class="result-card">
+              <span class="result-label">Remaining Interest-Free Window:</span>
+              <span class="result-value" id="calc-out-grace" style="font-size: 1.05rem;">Calculating...</span>
+            </div>
+
+            <p style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.5;">
+              All calculations in Kapture are executed via Kotlin <code>Long</code> integer arithmetic in paise, preventing fractional currency drift.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Security & Privacy Breakdown -->
+    <section class="security-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-teal">Zero-Trust Architecture</span>
+          <h2 class="section-title">Your Financial Data Stays Yours. Forever.</h2>
+          <p class="section-desc">We believe privacy is a fundamental human right, not a premium feature. Here is our technical commitment to your security.</p>
+        </div>
+
+        <div class="security-grid">
+          <div class="security-card">
+            <div class="security-card-header">
+              <span style="font-size: 1.8rem;">🔒</span>
+              <h3 class="feature-title">100% Offline Storage</h3>
+            </div>
+            <p class="feature-text">Your financial data never touches an external cloud database or intermediate API server. Everything is stored in Room SQLite within Android's private sandboxed app storage.</p>
+          </div>
+
+          <div class="security-card">
+            <div class="security-card-header">
+              <span style="font-size: 1.8rem;">🛡️</span>
+              <h3 class="feature-title">AES-256-GCM Backups</h3>
+            </div>
+            <p class="feature-text">Backups are cryptographically encrypted using AES-256-GCM with PBKDF2 key derivation (65,536 iterations, 256-bit key length, 16-byte random salt, 128-bit authentication tag).</p>
+          </div>
+
+          <div class="security-card">
+            <div class="security-card-header">
+              <span style="font-size: 1.8rem;">🚫</span>
+              <h3 class="feature-title">Zero Sensitive Credentials</h3>
+            </div>
+            <p class="feature-text">Kapture never asks for, requires, or stores bank login passwords, PINs, OTPs, or 3-digit card CVVs. Card numbers are stored with standard PCI-style masking (last 4 digits).</p>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 36px;">
+          <a href="privacy.html" class="btn btn-secondary">Read Full Security & Privacy Audit &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-purple">Got Questions?</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-desc">Transparent answers about Kapture's offline functionality, SMS processing, and security model.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Is Kapture really 100% offline? How does it work?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Kapture does not run any cloud servers, backend databases, or analytics endpoints. All accounts, statements, transactions, and categories are saved in an on-device SQLite database managed by Android Jetpack Room. You can put your phone in Airplane Mode and use every feature seamlessly.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How does transaction detection work without the internet?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>When authorized by the user, Kapture analyzes local SMS alerts from verified Indian financial senders (e.g., SBI, HDFC, ICICI, Axis, Kotak, BOB) entirely on-device using a high-performance regex engine. It extracts the merchant, amount, transaction type (Debit, Credit, Refund), and matches the last 4 digits to your configured card or bank account.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Does Kapture request my bank passwords or CVV?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>Never. Kapture has zero integration with bank login systems and will never ask for your internet banking passwords, UPI PINs, OTPs, or credit card CVV codes. Only the last 4 digits of account or card numbers are stored for identification.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How can I backup and transfer my data to a new phone?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>Kapture provides an export engine using Android's Storage Access Framework (SAF). You can generate an encrypted AES-256-GCM backup file protected by your custom passphrase, or export your ledger to CSV files. The backup file can then be restored onto any Android device running Kapture.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What is Trusted Legacy Recovery?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>Trusted Legacy Recovery allows you to designate an emergency nominee (spouse, parent, child, or trustee) and generate an encrypted emergency export containing your financial account portfolio and vault documents, ensuring your loved ones can locate vital assets in unforeseen events.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="container">
+      <div class="cta-banner">
+        <h2 style="font-size: 2.25rem; font-weight: 800; color: #FFFFFF;">Ready for Financial Clarity Without Sacrificing Privacy?</h2>
+        <p style="color: var(--text-secondary); max-width: 600px; font-size: 1.05rem;">
+          Download Kapture v2.1.1 today and experience a deterministic, offline credit card and personal wealth ledger built for absolute sovereignty.
+        </p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;">
+          <a href="https://github.com/OffensiveKrish/Kapture/releases/download/v2.1.1/Kapture-v2.1.1-release.apk" class="btn btn-primary">
+            <span>📥 Download Signed APK (v2.1.1)</span>
+          </a>
+          <a href="https://github.com/OffensiveKrish/Kapture" class="btn btn-secondary" target="_blank" rel="noopener">
+            <span>⭐ View GitHub Repository</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/images/kapture_wordmark_dark.png" alt="Kapture" style="height: 32px; width: auto;">
+          <p class="footer-desc">
+            Privacy-first, 100% offline personal finance and credit card portfolio manager for Android. Built with Kotlin, Jetpack Compose, and Room SQLite.
+          </p>
+          <div style="display: flex; gap: 8px;">
+            <span class="badge badge-teal" style="font-size: 0.72rem;">v2.1.1 Production</span>
+            <span class="badge badge-purple" style="font-size: 0.72rem;">Zero Trackers</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="features.html" class="footer-link">Feature Catalog</a></li>
+            <li><a href="detection.html" class="footer-link">Transaction Detection</a></li>
+            <li><a href="privacy.html" class="footer-link">Privacy & Security</a></li>
+            <li><a href="download.html" class="footer-link">Download Releases</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Resources</h4>
+          <ul class="footer-links">
+            <li><a href="faq.html" class="footer-link">FAQ & Support</a></li>
+            <li><a href="https://github.com/OffensiveKrish/Kapture" class="footer-link" target="_blank" rel="noopener">GitHub Source Code</a></li>
+            <li><a href="https://github.com/OffensiveKrish/Kapture/releases" class="footer-link" target="_blank" rel="noopener">Release Notes</a></li>
+            <li><a href="https://github.com/OffensiveKrish/Kapture/issues" class="footer-link" target="_blank" rel="noopener">Report an Issue</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Open Source & Standards</h4>
+          <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 12px;">
+            Deterministic calculations adhering to RBI guidelines for healthy credit utilization (&lt;30%) and standard PCI masked identifiers.
+          </p>
+          <a href="https://github.com/OffensiveKrish/Kapture/blob/main/CHANGELOG.md" class="footer-link" target="_blank" rel="noopener">&rarr; View Full Changelog</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          &copy; 2026 Kapture Project. All rights reserved. Open source under Apache 2.0 / MIT.
+        </div>
+        <div>
+          Crafted with Kotlin & Jetpack Compose. Zero cloud logs.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features Catalog — Kapture Android Personal Finance</title>
+  <meta name="description" content="Explore Kapture's 43+ dedicated Android screens: Credit card portfolio management, deterministic ledger, EMI amortization, fee waiver countdowns, and financial vault.">
+  <link rel="canonical" href="https://offensivekrish.github.io/Kapture/features.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://offensivekrish.github.io/Kapture/features.html">
+  <meta property="og:title" content="Features Catalog — Kapture Android Personal Finance">
+  <meta property="og:description" content="Explore Kapture's 43+ dedicated screens across multi-card credit tracking, bank discovery, EMI calculations, and statement reconciliation.">
+  <meta property="og:image" content="https://offensivekrish.github.io/Kapture/assets/images/app_logo.png">
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-link" aria-label="Kapture Home">
+        <img src="assets/images/kapture_wordmark_dark.png" alt="Kapture Logo" class="brand-logo-img">
+      </a>
+
+      <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="features.html" class="nav-link active">Features</a></li>
+        <li><a href="detection.html" class="nav-link">Detection</a></li>
+        <li><a href="privacy.html" class="nav-link">Privacy & Security</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ & Support</a></li>
+        <li><a href="download.html" class="nav-link">Download</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://github.com/OffensiveKrish/Kapture/releases/latest" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+          <span>Get v2.1.1 APK</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="hero-section" style="padding: 50px 0 30px;">
+      <div class="container text-center" style="text-align: center;">
+        <span class="badge badge-purple" style="margin-bottom: 14px;">43+ Verified Android Screens</span>
+        <h1 class="hero-title" style="font-size: 2.75rem;">Complete Feature & Module Inventory</h1>
+        <p class="hero-subtitle" style="margin: 0 auto; max-width: 680px;">
+          Kapture is built around a comprehensive personal wealth and liability management architecture. Every module is verified against our production Kotlin and Jetpack Compose codebase.
+        </p>
+      </div>
+    </section>
+
+    <!-- Five Bottom Navigation Domains -->
+    <section class="features-section" style="padding-top: 20px;">
+      <div class="container">
+        <!-- 1. Home Dashboard Domain -->
+        <div style="margin-bottom: 60px;">
+          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 24px; border-bottom: 1px solid var(--border-subtle); padding-bottom: 14px;">
+            <span style="font-size: 2rem;">🏠</span>
+            <div>
+              <h2 style="font-size: 1.85rem; color: #FFFFFF;">1. Home Dashboard (`dashboard`)</h2>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Primary entry point providing total financial position and immediate actionable intelligence.</p>
+            </div>
+          </div>
+
+          <div class="cards-grid">
+            <div class="feature-card">
+              <h3 class="feature-title">Real-Time Net Worth & Utilization</h3>
+              <p class="feature-text">Calculates total outstanding debts vs total credit limit. Displays a dynamic utilization gauge with RBI-recommended &lt;30% healthy threshold coloring.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Smart Optimal Spend Order Carousel</h3>
+              <p class="feature-text">Ranks your credit cards in real-time based on the longest remaining interest-free window, ensuring you always know which card to swipe today.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Critical Overdue Alerts & Pay Triggers</h3>
+              <p class="feature-text">Highlights unsettled overdue balances and bills due within 3, 5, or 7 days with quick 'Pay Now' modal shortcuts.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Transactions & Ledger Domain -->
+        <div style="margin-bottom: 60px;">
+          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 24px; border-bottom: 1px solid var(--border-subtle); padding-bottom: 14px;">
+            <span style="font-size: 2rem;">🧾</span>
+            <div>
+              <h2 style="font-size: 1.85rem; color: #FFFFFF;">2. Transactions & Payment Ledger</h2>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Deterministic double-entry style accounting using 64-bit integer minor currency math (paise/cents).</p>
+            </div>
+          </div>
+
+          <div class="cards-grid">
+            <div class="feature-card">
+              <h3 class="feature-title">Universal Transaction History (`transactions`)</h3>
+              <p class="feature-text">Searchable and filterable ledger across cards, banks, categories, and date ranges. Includes merchant logo resolution and raw SMS trace inspection.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Bill Payment Tracking (`payments`)</h3>
+              <p class="feature-text">Records bill payments across UPI, Net Banking, Debit Cards, and Cash with UTR reference numbers and Completed/Pending/Failed states.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Receipt Photo Vault (`receipt_viewer`)</h3>
+              <p class="feature-text">Sandboxed attachment storage allowing users to snap and link physical paper receipts directly to individual ledger entries.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Recurring Subscriptions (`recurring_transactions`)</h3>
+              <p class="feature-text">Tracks planned monthly/annual recurring charges (Netflix, Prime, Gym, SaaS) with next scheduled charge countdowns and pause toggles.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Credit Cards & Billing Cycles -->
+        <div style="margin-bottom: 60px;">
+          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 24px; border-bottom: 1px solid var(--border-subtle); padding-bottom: 14px;">
+            <span style="font-size: 2rem;">💳</span>
+            <div>
+              <h2 style="font-size: 1.85rem; color: #FFFFFF;">3. Credit Cards & Billing Cycles</h2>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Full lifecycle tracking from statement closing to payment settlement and fee waivers.</p>
+            </div>
+          </div>
+
+          <div class="cards-grid">
+            <div class="feature-card">
+              <h3 class="feature-title">ISO 7810 ID-1 Card Visualizer</h3>
+              <p class="feature-text">High-fidelity animated digital card visualizer rendering EMV chip, contactless waves, bank badge, network brand (RuPay, Visa, Mastercard, Amex), and masked digits.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Billing Cycle Timeline (`billing_cycle/{cardId}`)</h3>
+              <p class="feature-text">Visualizes the 4 critical cycle dates: Statement Generation Date, Billing Cutoff Date, Payment Due Date, and Next Statement Date.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Annual Fee Waiver Tracker (`fee_waiver`)</h3>
+              <p class="feature-text">Monitors cumulative qualifying spends against annual waiver targets (e.g. ₹2,00,000/yr), flagging waiver-excluded transactions (fuel/wallet loads).</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Statement Settlement Mode (`settlement`)</h3>
+              <p class="feature-text">Verifies payment amounts against billed statements, computes residual payable balances, and assigns verified 'PAID' badges.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. Financial Accounts & Multi-Asset Portfolio -->
+        <div style="margin-bottom: 60px;">
+          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 24px; border-bottom: 1px solid var(--border-subtle); padding-bottom: 14px;">
+            <span style="font-size: 2rem;">🏦</span>
+            <div>
+              <h2 style="font-size: 1.85rem; color: #FFFFFF;">4. Universal Multi-Asset Accounts Portfolio</h2>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Manage liquid cash, government guaranteed schemes, and long-term investments in strict isolation.</p>
+            </div>
+          </div>
+
+          <div class="cards-grid">
+            <div class="feature-card">
+              <h3 class="feature-title">Bank Accounts (`bank_accounts`)</h3>
+              <p class="feature-text">Live running balances auto-synchronized from authorized debit/credit SMS alerts. Debit cards and bank transactions are strictly segregated from credit cards.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Digital Wallets (`wallets_module`)</h3>
+              <p class="feature-text">Tracks balances across Paytm, PhonePe, Amazon Pay, and custom prepaid instruments.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Fixed Deposits & Govt Schemes (`deposits_schemes_module`)</h3>
+              <p class="feature-text">Tracks principal deposits, maturity dates, interest rates, and compounding periods for FDs, RDs, PPF, Sukanya Samriddhi, and EPF.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Investments & Gold (`investments_gold_module`)</h3>
+              <p class="feature-text">Monitors mutual funds, direct equity holdings, digital gold grams, and Sovereign Gold Bonds (SGB) with purchase dates and tranches.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Other Assets & Liabilities (`other_assets_liabilities_module`)</h3>
+              <p class="feature-text">Maintains real estate valuations, vehicle equity, home loans, personal loans, and education loans for complete balance sheet fidelity.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">EMI Amortization Engine (`emi_list`)</h3>
+              <p class="feature-text">Computes exact EMI amortization tables, separating monthly principal repayment from interest carrying costs and loan closure dates.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. Intelligence, Insights & Vault -->
+        <div style="margin-bottom: 60px;">
+          <div style="display: flex; align-items: center; gap: 14px; margin-bottom: 24px; border-bottom: 1px solid var(--border-subtle); padding-bottom: 14px;">
+            <span style="font-size: 2rem;">📊</span>
+            <div>
+              <h2 style="font-size: 1.85rem; color: #FFFFFF;">5. Insights, Financial Vault & Nominee Recovery</h2>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Actionable spending trends, encrypted document protection, and emergency family continuity.</p>
+            </div>
+          </div>
+
+          <div class="cards-grid">
+            <div class="feature-card">
+              <h3 class="feature-title">Reports & Category Analytics (`reports`)</h3>
+              <p class="feature-text">Visualizes net monthly cashflow, category breakdown donuts, top merchant expenditure rankings, and month-over-month variances.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Statement Reconciliation Mode (`reconciliation`)</h3>
+              <p class="feature-text">Interactive audit sessions comparing physical monthly bank PDFs against local transactions with an unverified discrepancy checklist.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Encrypted Financial Vault (`financial_vault`)</h3>
+              <p class="feature-text">Stores tax records, bank statements, insurance policies, and identity documents in app-sandboxed encrypted storage with expiry alerts.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3 class="feature-title">Trusted Legacy Recovery (`partner_recovery_settings`)</h3>
+              <p class="feature-text">Enables users to assign a trusted partner or family nominee with explicit consent controls for encrypted emergency financial portfolio generation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="container" style="padding-bottom: 60px;">
+      <div class="cta-banner">
+        <h2 style="font-size: 2rem; font-weight: 800; color: #FFFFFF;">Experience All 43+ Screens in Kapture v2.1.1</h2>
+        <p style="color: var(--text-secondary); max-width: 600px;">
+          Get the production signed APK from GitHub Releases and take immediate control of your credit cards and personal ledger.
+        </p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="https://github.com/OffensiveKrish/Kapture/releases/download/v2.1.1/Kapture-v2.1.1-release.apk" class="btn btn-primary">
+            <span>📥 Download APK (v2.1.1)</span>
+          </a>
+          <a href="download.html" class="btn btn-secondary">
+            <span>View Release Checklist &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>&copy; 2026 Kapture Project. All 43+ screens verified against production source code.</div>
+        <div><a href="index.html" class="footer-link">Back to Home &uarr;</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

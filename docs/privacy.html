@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy & Security Manifesto — Kapture Android</title>
+  <meta name="description" content="Technical audit of Kapture's security model: 100% offline Room SQLite storage, AES-256-GCM PBKDF2 encryption, BiometricPrompt, and zero-telemetry guarantee.">
+  <link rel="canonical" href="https://offensivekrish.github.io/Kapture/privacy.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://offensivekrish.github.io/Kapture/privacy.html">
+  <meta property="og:title" content="Privacy & Security Manifesto — Kapture Android">
+  <meta property="og:description" content="No remote servers, no analytics, no bank passwords. Detailed cryptographic and permissions breakdown.">
+  <meta property="og:image" content="https://offensivekrish.github.io/Kapture/assets/images/app_logo.png">
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-link" aria-label="Kapture Home">
+        <img src="assets/images/kapture_wordmark_dark.png" alt="Kapture Logo" class="brand-logo-img">
+      </a>
+
+      <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="features.html" class="nav-link">Features</a></li>
+        <li><a href="detection.html" class="nav-link">Detection</a></li>
+        <li><a href="privacy.html" class="nav-link active">Privacy & Security</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ & Support</a></li>
+        <li><a href="download.html" class="nav-link">Download</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://github.com/OffensiveKrish/Kapture/releases/latest" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+          <span>Get v2.1.1 APK</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="hero-section" style="padding: 50px 0 30px;">
+      <div class="container text-center" style="text-align: center;">
+        <span class="badge badge-purple" style="margin-bottom: 14px;">Cryptographic Transparency</span>
+        <h1 class="hero-title" style="font-size: 2.75rem;">Privacy & Security Architecture</h1>
+        <p class="hero-subtitle" style="margin: 0 auto; max-width: 680px;">
+          An exhaustive technical breakdown of how Kapture protects user financial records, prevents data extraction, and eliminates third-party attack vectors.
+        </p>
+      </div>
+    </section>
+
+    <!-- Visual Showcase / App Lock Frame -->
+    <section class="showcase-section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="showcase-container">
+          <div class="showcase-info">
+            <span class="badge badge-teal">Hardware Biometric Auth</span>
+            <h3 class="showcase-title">Hardware-Backed Device Protection</h3>
+            <p class="showcase-desc">
+              Kapture integrates with AndroidX <code>BiometricPrompt</code> to support hardware-backed fingerprint and face unlock with device PIN/credential fallback. Additionally, Kapture features an in-app 3x3 touch canvas pattern lock hashed with cryptographic salted SHA-256.
+            </p>
+            <ul class="showcase-points">
+              <li class="showcase-point"><span class="showcase-point-icon">&#10003;</span><span>Zero biometric data stored by the app; handled entirely by Android OS Trusted Execution Environment (TEE).</span></li>
+              <li class="showcase-point"><span class="showcase-point-icon">&#10003;</span><span>Pattern locks use PBKDF2 / salted SHA-256 hashing to thwart brute-force memory extraction.</span></li>
+              <li class="showcase-point"><span class="showcase-point-icon">&#10003;</span><span>Optional notification masking keeps balances private on your device lockscreen.</span></li>
+            </ul>
+          </div>
+
+          <div class="showcase-frame">
+            <div class="phone-mockup">
+              <div class="phone-screen">
+                <img src="assets/images/screenshot_security.png" alt="Kapture Android Biometric Lock Screen">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cryptographic Architecture Grid -->
+    <section class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-purple">Verified Cryptographic Specifications</span>
+          <h2 class="section-title">Security by Mathematical Proof</h2>
+          <p class="section-desc">Verified against <code>BackupCryptoEngine.kt</code> and Android Manifest security declarations.</p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="feature-card">
+            <h3 class="feature-title">AES-256-GCM Encryption</h3>
+            <p class="feature-text">
+              Database backups and vault documents utilize Galois/Counter Mode (GCM) with a 256-bit key length and 128-bit authentication tag, providing confidentiality and integrity authentication against tampering.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">PBKDF2 Key Derivation</h3>
+            <p class="feature-text">
+              User passphrases are stretched via <code>PBKDF2WithHmacSHA256</code> with 65,536 iterations and 16 bytes of cryptographically secure random salt generated via <code>SecureRandom</code>.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Sandboxed Private Storage</h3>
+            <p class="feature-text">
+              The SQLite database lives strictly inside <code>context.filesDir</code>. Other apps on the device cannot read or inspect your financial tables without root access.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Cleartext Traffic Blocked</h3>
+            <p class="feature-text">
+              The Android manifest strictly enforces <code>usesCleartextTraffic="false"</code> and <code>allowBackup="false"</code> to block unencrypted HTTP transmission and unauthorized ADB cloud extraction.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Zero Third-Party SDKs</h3>
+            <p class="feature-text">
+              Audited dependency tree: Zero Google AdMob, zero Facebook Graph SDK, zero branch.io trackers, zero analytics brokers. What happens on your phone stays on your phone.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Non-Destructive Local Backups</h3>
+            <p class="feature-text">
+              Export and import data via Android's native Storage Access Framework (SAF). Store your encrypted backup in any personal storage location you control (USB drive, local folder).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Android Permissions Audit Table -->
+    <section class="features-section" style="padding-top: 0;">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-teal">Full Transparency</span>
+          <h2 class="section-title">Android Permissions Audit</h2>
+          <p class="section-desc">Every permission requested in <code>AndroidManifest.xml</code> has a justified, minimal purpose.</p>
+        </div>
+
+        <div style="background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); overflow-x: auto;">
+          <table style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem;">
+            <thead>
+              <tr style="background: var(--bg-surface-elevated); border-bottom: 1px solid var(--border-subtle);">
+                <th style="padding: 16px 20px; color: #FFFFFF;">Permission</th>
+                <th style="padding: 16px 20px; color: #FFFFFF;">Protection Level</th>
+                <th style="padding: 16px 20px; color: #FFFFFF;">Required Functionality</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom: 1px solid var(--border-subtle);">
+                <td style="padding: 16px 20px; font-family: monospace; color: var(--color-primary-light);">RECEIVE_SMS / READ_SMS</td>
+                <td style="padding: 16px 20px; color: var(--color-amber-warning);">Runtime / User Consent</td>
+                <td style="padding: 16px 20px; color: var(--text-secondary);">Enables the on-device regex engine to detect bank debits, credit card purchases, and bill dates locally. Optional: App works 100% with manual entry if declined.</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border-subtle);">
+                <td style="padding: 16px 20px; font-family: monospace; color: var(--color-primary-light);">USE_BIOMETRIC</td>
+                <td style="padding: 16px 20px; color: var(--color-teal-success);">Normal</td>
+                <td style="padding: 16px 20px; color: var(--text-secondary);">Allows biometric fingerprint and face unlock via AndroidX BiometricPrompt.</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border-subtle);">
+                <td style="padding: 16px 20px; font-family: monospace; color: var(--color-primary-light);">SCHEDULE_EXACT_ALARM</td>
+                <td style="padding: 16px 20px; color: var(--color-teal-success);">Normal</td>
+                <td style="padding: 16px 20px; color: var(--text-secondary);">Schedules exact on-device payment due date reminders so you never incur credit card late fees.</td>
+              </tr>
+              <tr style="border-bottom: 1px solid var(--border-subtle);">
+                <td style="padding: 16px 20px; font-family: monospace; color: var(--color-primary-light);">POST_NOTIFICATIONS</td>
+                <td style="padding: 16px 20px; color: var(--color-amber-warning);">Runtime</td>
+                <td style="padding: 16px 20px; color: var(--text-secondary);">Posts local reminder alerts and in-app software update notifications.</td>
+              </tr>
+              <tr>
+                <td style="padding: 16px 20px; font-family: monospace; color: var(--color-primary-light);">INTERNET / ACCESS_NETWORK_STATE</td>
+                <td style="padding: 16px 20px; color: var(--color-teal-success);">Normal</td>
+                <td style="padding: 16px 20px; color: var(--text-secondary);">Used solely for querying public GitHub releases for software updates and optional user-authorized Google Drive backups. Financial ledger data is never transmitted.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="container" style="padding-bottom: 60px;">
+      <div class="cta-banner">
+        <h2 style="font-size: 2rem; font-weight: 800; color: #FFFFFF;">Reclaim Your Financial Privacy</h2>
+        <p style="color: var(--text-secondary); max-width: 600px;">
+          Install Kapture on your Android device and experience complete financial management without surrendering your private life.
+        </p>
+        <a href="download.html" class="btn btn-primary">
+          <span>📥 Go to Download Center &rarr;</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>&copy; 2026 Kapture Project. Privacy verified by mathematical proofs and open source code.</div>
+        <div><a href="index.html" class="footer-link">Back to Home &uarr;</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

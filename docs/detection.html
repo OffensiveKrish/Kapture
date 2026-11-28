@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transaction Detection Engine — Kapture Android</title>
+  <meta name="description" content="Inside Kapture's on-device financial detection engine: Offline SMS parsing, RBI-compliant bank matching, deduplication pipelines, and the Unified Review Center.">
+  <link rel="canonical" href="https://offensivekrish.github.io/Kapture/detection.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://offensivekrish.github.io/Kapture/detection.html">
+  <meta property="og:title" content="Transaction Detection Engine — Kapture Android">
+  <meta property="og:description" content="100% on-device SMS parsing with zero cloud exposure. Automatic Indian bank identification, credit card vs bank debit isolation, and deduplication.">
+  <meta property="og:image" content="https://offensivekrish.github.io/Kapture/assets/images/app_logo.png">
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-link" aria-label="Kapture Home">
+        <img src="assets/images/kapture_wordmark_dark.png" alt="Kapture Logo" class="brand-logo-img">
+      </a>
+
+      <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="features.html" class="nav-link">Features</a></li>
+        <li><a href="detection.html" class="nav-link active">Detection</a></li>
+        <li><a href="privacy.html" class="nav-link">Privacy & Security</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ & Support</a></li>
+        <li><a href="download.html" class="nav-link">Download</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://github.com/OffensiveKrish/Kapture/releases/latest" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+          <span>Get v2.1.1 APK</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="hero-section" style="padding: 50px 0 30px;">
+      <div class="container text-center" style="text-align: center;">
+        <span class="badge badge-teal" style="margin-bottom: 14px;">100% On-Device Intelligence</span>
+        <h1 class="hero-title" style="font-size: 2.75rem;">Transaction & Account Detection Engine</h1>
+        <p class="hero-subtitle" style="margin: 0 auto; max-width: 680px;">
+          How Kapture securely parses incoming financial SMS alerts and notifications locally on Android without transmitting a single byte of your financial history over the internet.
+        </p>
+      </div>
+    </section>
+
+    <!-- Pipeline Architecture Section -->
+    <section class="features-section" style="padding-top: 20px;">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-purple">4-Stage Pipeline</span>
+          <h2 class="section-title">The On-Device Detection Architecture</h2>
+          <p class="section-desc">From incoming SMS broadcast to ledger entry: verified against <code>TransactionDetectionPipeline.kt</code>.</p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">1️⃣</div>
+            <h3 class="feature-title">Sender Whitelist & Hygiene Filtering</h3>
+            <p class="feature-text">
+              The engine intercepts SMS broadcasts only from verified banking sender headers (e.g., <code>VK-HDFCBK</code>, <code>AD-SBICRD</code>, <code>BZ-ICICIB</code>, <code>AXISBK</code>, <code>KOTAKB</code>). Personal and promotional messages are discarded immediately before regex execution.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">2️⃣</div>
+            <h3 class="feature-title">Deterministic Transaction Extraction</h3>
+            <p class="feature-text">
+              Specialized Kotlin regex parsers extract transaction metadata: Exact Currency Amount (converted to integer paise), Merchant/Vendor Name, Transaction Type (Debit, Credit, Refund, Bill Payment), and Card or Account Masked Digits (e.g. <code>XX1234</code>).
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">3️⃣</div>
+            <h3 class="feature-title">Account Isolation & Matching</h3>
+            <p class="feature-text">
+              Matches extracted digits against your configured Credit Cards or Bank Accounts. <strong>Strict Isolation Guarantee:</strong> Bank debits and UPI transactions are never misclassified as credit card spending, preserving ledger integrity.
+            </p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">4️⃣</div>
+            <h3 class="feature-title">Cryptographic Deduplication</h3>
+            <p class="feature-text">
+              Computes a deterministic deduplication hash using the bank transaction reference, UTR, amount, and timestamp. Prevents duplicate charges from duplicate SMS retries or notification reposts while independently preserving identical legitimate transactions with distinct IDs.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visual Demonstration / Screenshot Box -->
+    <section class="showcase-section">
+      <div class="container">
+        <div class="showcase-container">
+          <div class="showcase-info">
+            <span class="badge badge-teal">Unified Review Center</span>
+            <h3 class="showcase-title">Zero Guesswork. Complete User Control.</h3>
+            <p class="showcase-desc">
+              When a transaction has low confidence or ambiguity (e.g. new merchant or newly opened bank account), Kapture never corrupts your database with guessed data. It stages the entry in the <strong>Unified Inbox & Review Center</strong> for your explicit one-tap approval.
+            </p>
+            <ul class="showcase-points">
+              <li class="showcase-point"><span class="showcase-point-icon">&#10003;</span><span><strong>Auto-Discovery:</strong> Discovers new bank accounts and credit cards with a single tap.</span></li>
+              <li class="showcase-point"><span class="showcase-point-icon">&#10003;</span><span><strong>Manual Account Assignment:</strong> Re-link any transaction to a specific card or bank account.</span></li>
+              <li class="showcase-point"><span class="showcase-point-icon">&#10003;</span><span><strong>Full Traceability:</strong> View the original raw SMS body alongside the parsed financial record.</span></li>
+            </ul>
+          </div>
+
+          <div class="showcase-frame">
+            <div class="phone-mockup">
+              <div class="phone-screen">
+                <img src="assets/images/screenshot_accounts.png" alt="Kapture Bank Accounts and Auto-Detection Screen">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Indian Bank Support Matrix -->
+    <section class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-purple">RBI-Recognized Banks</span>
+          <h2 class="section-title">Tested & Tuned for Indian Financial Institutions</h2>
+          <p class="section-desc">Pre-calibrated patterns verified against <code>rbi_recognized_banks_india.json</code>.</p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="feature-card">
+            <h3 class="feature-title">State Bank of India (SBI & SBI Card)</h3>
+            <p class="feature-text">Parses SimplyClick, SimplySave, Prime cards, and SBI savings account debits/credits with exact UPI reference extraction.</p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">HDFC Bank</h3>
+            <p class="feature-text">Extracts Regalia, Millennia, Diners Black, and Infinia spends, along with SmartBuy rewards and bill payment confirmations.</p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">ICICI Bank</h3>
+            <p class="feature-text">Handles Amazon Pay ICICI, Coral, and Sapphiro cards, parsing both domestic and international spends with OTP isolation.</p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Axis Bank</h3>
+            <p class="feature-text">Supports Neo, Flipkart Axis, Magnus, and Atlas alerts with fee waiver spend categorization.</p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Kotak, PNB, BOB & IndusInd</h3>
+            <p class="feature-text">Pre-configured pattern matching for leading private and public sector banking SMS formats.</p>
+          </div>
+
+          <div class="feature-card">
+            <h3 class="feature-title">Fintech & Neo-Cards</h3>
+            <p class="feature-text">Full support for Slice, OneCard, Federal Scapia, and Jupiter transaction patterns.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="container" style="padding-bottom: 60px;">
+      <div class="cta-banner">
+        <h2 style="font-size: 2rem; font-weight: 800; color: #FFFFFF;">Experience Effortless Automated Ledger Tracking</h2>
+        <p style="color: var(--text-secondary); max-width: 600px;">
+          Install Kapture v2.1.1 on your Android smartphone and watch your transactions organize themselves with zero privacy invasion.
+        </p>
+        <a href="https://github.com/OffensiveKrish/Kapture/releases/download/v2.1.1/Kapture-v2.1.1-release.apk" class="btn btn-primary">
+          <span>📥 Download v2.1.1 APK</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>&copy; 2026 Kapture Project. 100% on-device SMS parsing verified.</div>
+        <div><a href="index.html" class="footer-link">Back to Home &uarr;</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

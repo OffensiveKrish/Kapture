@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ & Support — Kapture Android Personal Finance</title>
+  <meta name="description" content="Frequently asked questions, troubleshooting, and direct support for Kapture Android. Offline data recovery, SMS permissions, and billing cycle calculations.">
+  <link rel="canonical" href="https://offensivekrish.github.io/Kapture/faq.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://offensivekrish.github.io/Kapture/faq.html">
+  <meta property="og:title" content="FAQ & Support — Kapture Android Personal Finance">
+  <meta property="og:description" content="Answers to common questions and support for Kapture offline personal finance manager.">
+  <meta property="og:image" content="https://offensivekrish.github.io/Kapture/assets/images/app_logo.png">
+
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Header Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-link" aria-label="Kapture Home">
+        <img src="assets/images/kapture_wordmark_dark.png" alt="Kapture Logo" class="brand-logo-img">
+      </a>
+
+      <button class="mobile-menu-btn" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="features.html" class="nav-link">Features</a></li>
+        <li><a href="detection.html" class="nav-link">Detection</a></li>
+        <li><a href="privacy.html" class="nav-link">Privacy & Security</a></li>
+        <li><a href="faq.html" class="nav-link active">FAQ & Support</a></li>
+        <li><a href="download.html" class="nav-link">Download</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://github.com/OffensiveKrish/Kapture/releases/latest" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+          <span>Get v2.1.1 APK</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="hero-section" style="padding: 50px 0 30px;">
+      <div class="container text-center" style="text-align: center;">
+        <span class="badge badge-purple" style="margin-bottom: 14px;">Support & Guides</span>
+        <h1 class="hero-title" style="font-size: 2.75rem;">Frequently Asked Questions & Support</h1>
+        <p class="hero-subtitle" style="margin: 0 auto; max-width: 680px;">
+          Find immediate answers to common questions about Kapture's offline architecture, backups, calculations, and submit inquiries directly.
+        </p>
+      </div>
+    </section>
+
+    <!-- Detailed FAQ Section -->
+    <section class="faq-section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>What happens if I lose my phone? How do I recover my data?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>Because Kapture does not upload data to an unencrypted cloud server, your data is as safe as your backups. We recommend periodically exporting an <strong>AES-256-GCM encrypted backup file</strong> from <em>Settings &gt; Backup</em> and saving it to your personal storage (such as a microSD card, USB drive, or private drive). On a new phone, simply install Kapture and tap <em>Restore</em> with your passphrase.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Why does Kapture need the SMS permission? Is it safe?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>The SMS permission is used exclusively on-device by our local regex parser to detect debit and credit alerts sent by financial institutions. Kapture never uploads your SMS logs anywhere, does not read personal OTPs or chat messages, and ignores messages from non-banking senders. Furthermore, the SMS permission is completely optional—you can decline it and use Kapture with manual ledger entries.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How does the Interest-Free Ranking calculate the best card to spend?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>The <code>InterestFreeSortEngine</code> takes each card's configured statement generation day and payment due date. If today is just after a card's statement generation date, that card offers the maximum interest-free window (up to 50 or 52 days). Kapture dynamically sorts cards descending by remaining interest-free days so you maximize liquid cash retention.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Why are all calculations done in integer minor units (paise)?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>Standard floating-point numbers (such as <code>Double</code> or <code>Float</code>) suffer from binary representation inaccuracies (e.g. <code>0.1 + 0.2 = 0.30000000000000004</code>). In financial ledgers with hundreds of transactions, these rounding errors compound into balance discrepancies. Kapture uses 64-bit Kotlin <code>Long</code> integers where 1 Rupee = 100 paise, ensuring zero rounding drift.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Does Kapture work outside of India?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Kapture supports international currency symbols (USD $, EUR €, GBP £, JPY ¥, CAD $, AUD $, AED, SGD, and custom symbol overrides). While the automated SMS parser is currently tuned for Indian banking formats, all credit card tracking, statement cycles, fee waivers, and manual ledger features work worldwide.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>How do I report bugs or suggest new features?</span>
+              <span class="faq-toggle-icon">&#9660;</span>
+            </button>
+            <div class="faq-answer">
+              <p>Kapture is an open-source project hosted on GitHub. You can file bug reports, submit feature requests, or inspect the source code directly on our <a href="https://github.com/OffensiveKrish/Kapture/issues" target="_blank" rel="noopener" style="color: var(--color-primary-light); text-decoration: underline;">GitHub Issues tracker</a>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Support & Contact Form Section -->
+    <section class="features-section" style="padding-top: 20px;">
+      <div class="container">
+        <div class="section-header">
+          <span class="badge badge-teal">Get in Touch</span>
+          <h2 class="section-title">Support & Feedback</h2>
+          <p class="section-desc">Have a question or encounter an issue? Reach out directly to the maintainer.</p>
+        </div>
+
+        <div style="max-width: 680px; margin: 0 auto; background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: var(--radius-xl); padding: 36px;">
+          <form action="mailto:krishsamanta1997@gmail.com" method="post" enctype="text/plain" style="display: flex; flex-direction: column; gap: 18px;">
+            <div class="input-group">
+              <label for="contact-name" class="input-label">Your Name</label>
+              <input type="text" id="contact-name" name="name" class="input-field" placeholder="e.g. Rahul Sharma" required>
+            </div>
+
+            <div class="input-group">
+              <label for="contact-email" class="input-label">Your Email Address</label>
+              <input type="email" id="contact-email" name="email" class="input-field" placeholder="e.g. rahul@example.com" required>
+            </div>
+
+            <div class="input-group">
+              <label for="contact-subject" class="input-label">Subject</label>
+              <select id="contact-subject" name="subject" class="input-field">
+                <option value="Feature Request">Feature Request</option>
+                <option value="Bug Report">Bug Report</option>
+                <option value="SMS Parser Pattern Request">SMS Parser Pattern Request</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label for="contact-message" class="input-label">Message Details</label>
+              <textarea id="contact-message" name="message" rows="5" class="input-field" placeholder="Describe your question or observation..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="margin-top: 10px;">
+              <span>✉️ Send Message via Email Client</span>
+            </button>
+
+            <div style="text-align: center; margin-top: 10px; font-size: 0.88rem; color: var(--text-muted);">
+              Or open a public issue directly on <a href="https://github.com/OffensiveKrish/Kapture/issues/new" target="_blank" rel="noopener" style="color: var(--color-primary-light); text-decoration: underline;">GitHub Issues</a>.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <div>&copy; 2026 Kapture Project. Designed with transparent documentation.</div>
+        <div><a href="index.html" class="footer-link">Back to Home &uarr;</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
